@@ -1,6 +1,10 @@
 # Home SOC Lite
 
+[![tests](https://github.com/EkinDeveci1907/home-soc-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/EkinDeveci1907/home-soc-lite/actions/workflows/tests.yml)
+
 A small security operations centre (SOC) that runs on one laptop. It reads login, web server and firewall logs into SQLite, runs four detection rules written as SQL, groups the matches into alerts tagged with MITRE ATT&CK techniques, and shows them on a dashboard where each alert opens up to its raw log lines and a next step.
+
+Live demo: https://ekindeveci1907.github.io/home-soc-lite/
 
 > **All logs in this repo are SYNTHETIC / MOCK.** `sample_logs/` was made by `make_sample_logs.py` for one day on a fictional server. It is not real traffic, systems or people. Outside IP addresses come from the documentation ranges 192.0.2.x, 198.51.100.x and 203.0.113.x (RFC 5737), which are never used on the real internet. The dashboard, the alerts CSV and the terminal output all carry a "SYNTHETIC / MOCK DATA" label.
 
