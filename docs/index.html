@@ -58,12 +58,14 @@
         <label>Severity <select id="severityFilter"></select></label>
         <span class="hint">Click an alert to see its log lines and what to do next.</span>
       </div>
+      <div class="table-scroll">
       <table class="alerts">
         <thead>
           <tr><th>ID</th><th>Severity</th><th>Rule</th><th>Source IP</th><th>User</th><th>First seen</th><th>What happened</th></tr>
         </thead>
         <tbody id="alertRows"></tbody>
       </table>
+      </div>
       <div id="detail" class="detail" hidden></div>
     </section>
 
