@@ -56,6 +56,8 @@ canvas { max-width: 100%; }
 /* alert table */
 .filters { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; font-size: 13px; color: var(--muted); }
 .filters select { border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; font-size: 13px; background: #fff; color: var(--ink); margin-left: 4px; }
+/* on a phone the table scrolls sideways inside its card instead of stretching the page */
+.table-scroll { overflow-x: auto; }
 table.alerts { width: 100%; border-collapse: collapse; font-size: 13px; }
 table.alerts th { text-align: left; color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--line); padding: 6px 8px; }
 table.alerts td { border-bottom: 1px solid var(--line); padding: 7px 8px; vertical-align: top; }
@@ -93,4 +95,5 @@ pre.evidence {
 @media (max-width: 760px) {
   .summary { grid-template-columns: 1fr 1fr; }
   .charts { grid-template-columns: 1fr; }
+  table.alerts { min-width: 820px; }
 }
